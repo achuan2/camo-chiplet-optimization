@@ -18,5 +18,5 @@
 
 Each family keeps per-seed metrics, summaries, and paired tests where recorded. Reference fronts and analysis manifests are retained where supplied. The 13 catalog entries contain 2,195 family-level records; analyses can reuse runs, so this is not a count of 2,195 independent optimizer executions.
 
-The approved Figure 1 in `docs/assets/` is an explanatory schematic. Its text and photographs are illustrative inputs, not experimental inference outputs.
+Figure 1 in `docs/assets/` is an explanatory schematic. The workload examples, violation profiles, and chiplet assignments illustrate the method; they are not measured results.
 

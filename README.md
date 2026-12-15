@@ -4,9 +4,13 @@
 
 CAMO jointly optimizes hardware configuration, layer mapping, chiplet placement, and scheduling for design-time-known multi-DNN batches. It combines shared evaluation, complementary constraint-profile archives, and bottleneck-guided feasibility repair with constrained NSGA-III selection.
 
-This repository accompanies the ACM TACO manuscript of the same title. It contains the C++ implementation, workload graphs, experiment configurations, preserved results, and reproducibility tools.
+This repository accompanies the manuscript of the same title. It contains the C++ implementation, workload graphs, experiment configurations, preserved results, and reproducibility tools.
 
 ![CAMO framework: illustrative inputs, the optimization loop, and the archive and repair mechanisms](docs/assets/camo-framework.png)
+
+[Figure 1 (vector PDF)](docs/assets/camo-framework.pdf)
+
+The heatmap shows four illustrative infeasible designs. Each row is a design, and each column is a constraint. White indicates no violation; darker purple indicates a larger normalized violation.
 
 ## Start here
 
