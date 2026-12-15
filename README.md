@@ -6,7 +6,7 @@ CAMO jointly optimizes hardware configuration, layer mapping, chiplet placement,
 
 This repository accompanies the manuscript of the same title. It contains the C++ implementation, workload graphs, experiment configurations, preserved results, and reproducibility tools.
 
-![CAMO framework: illustrative inputs, the optimization loop, and the archive and repair mechanisms](docs/assets/camo-framework.png)
+![CAMO framework: illustrative inputs, the optimization loop, and the archive and repair mechanisms](docs/assets/camo-framework-v4.png)
 
 [Figure 1 (vector PDF)](docs/assets/camo-framework.pdf)
 

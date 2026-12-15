@@ -6157,8 +6157,8 @@
   },
   {
     "file": "docs/assets/camo-framework.pdf",
-    "source": "advisor-approved CAMO Figure1 vector",
-    "source_sha256": "53683c2bb7a34d355104b534ec10801c41b974e8a74e25cf86858a2d7794ea7b",
-    "sha256": "53683c2bb7a34d355104b534ec10801c41b974e8a74e25cf86858a2d7794ea7b"
+    "source": "CAMO Figure 1 V4 vector PDF",
+    "source_sha256": "7e29598deba518ef49bda12ae3efce0d6f649e4128c0f8cfecf7e90aea212ae9",
+    "sha256": "7e29598deba518ef49bda12ae3efce0d6f649e4128c0f8cfecf7e90aea212ae9"
   }
 ]
