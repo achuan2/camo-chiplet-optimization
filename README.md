@@ -78,7 +78,7 @@ A run evaluates 250 random initial designs and re-evaluates two heuristic seeds.
 
 Evaluated repair proposals consume this shared allowance even when rejected. Remaining allowance evaluates immigrants; every offspring retains its current record, including unchanged offspring.
 
-The original RQ3 family instead uses a common **900-second evaluation-admission cutoff**, with in-flight evaluations completing normally. Its six reference-direction partitions and 125/125 archive capacities are preserved separately from the fixed-evaluation defaults.
+The original RQ3 comparison uses a **900-second optimizer cutoff**. The optimizer checks time before mutating each offspring, starting its repair, or generating an immigrant. An admitted repair can finish both attempts. RQ3 uses six reference-direction partitions and archive capacities of 125/125. In the separate timed mating-rule study, the deadline is checked before each evaluation.
 
 ## Build and run
 
@@ -121,7 +121,7 @@ Result families remain separate because they use family-specific reference front
 
 Each result directory provides per-seed metrics, summaries, and paired tests where available. Recorded method identifiers are retained; their CAMO aliases are explained in the data dictionary.
 
-The raw sensitivity CSVs are distributed separately as **`camo-ctaea-sensitivity-raw-v1.zip`**, with a matching SHA-256 file. Obtain the matching asset from this repository's [Releases](https://github.com/achuan2/camo-chiplet-optimization/releases), then:
+The raw sensitivity CSVs are distributed separately as **`camo-ctaea-sensitivity-raw-v1.zip`**, with a matching SHA-256 file. Obtain the matching asset from this repository's [raw data release](https://github.com/achuan2/camo-chiplet-optimization/releases/tag/raw-data-v1), then:
 
 ```bash
 python scripts/check_raw_release.py /path/to/camo-ctaea-sensitivity-raw-v1.zip

@@ -83,7 +83,7 @@ Choose a new output directory per invocation. The raw index selects 649 original
 - Empty final feasible sets retain HV `0` and IGD+ `+inf` in summaries. Finite-pair and zero-difference handling follow the recorded script.
 - The seed is the paired statistical unit. Original comparisons and the two mating-rule families keep their own correction groups.
 - Feasible evaluations, unique feasible designs, final feasible population size, and final nondominated objective vectors are distinct.
-- Timed protocols use admission cutoffs with in-flight completion. Simulated chiplet frequency is separate from host CPU frequency.
+- Original RQ3 checks time before each offspring mutation, repair entry, and immigrant generation. An admitted repair may finish both attempts. The root implementation used for the mating-rule study also checks each evaluator entry; running the portable 900-second example does not recreate the original RQ3 binary. Simulated chiplet frequency is separate from host CPU frequency.
 
 Original fixed-budget, original-RQ3, and later sensitivity versions are mapped in [Versions](VERSIONS.md).
 

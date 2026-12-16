@@ -14,7 +14,7 @@
 | RQ4 / Supplementary Table S12 | `results/thermal-audit/` | 60 selected candidate records and calibration report |
 | Supplementary Mobile-3 | `results/mobile3/` | Benchmark graphs and family metrics |
 | Supplementary Datacenter-4 | `results/datacenter4/`, `results/datacenter4-independent/` | Separate supplementary and independent-seed families |
-| Section 5.5 / Table 7 / Tables S16–S23 | `results/ctaea-sensitivity/` | 660 YAMLs, selected-run index, raw Release ZIP |
+| Section V-E / Table VII / Tables S16–S23 | `results/ctaea-sensitivity/` | 660 YAMLs, selected-run index, raw Release ZIP |
 
 Each family keeps per-seed metrics, summaries, and paired tests where recorded. Reference fronts and analysis manifests are retained where supplied. The 13 catalog entries contain 2,195 family-level records; analyses can reuse runs, so this is not a count of 2,195 independent optimizer executions.
 
